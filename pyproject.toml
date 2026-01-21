@@ -1,0 +1,27 @@
+[project]
+name = "aesur3dq8"
+version = "0.1.0"
+description = "Fast neural network surrogate for gravitational waveforms from binary black hole mergers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "Tasos Theodoropoulos" }
+]
+keywords = ["gravitational-waves", "neural-network", "surrogate-model", "black-holes"]
+dependencies = [
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+]
+
+[project.optional-dependencies]
+plot = [
+    "matplotlib>=3.7.0",
+]
+
+[project.scripts]
+aesur3dq8 = "aesur3dq8.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

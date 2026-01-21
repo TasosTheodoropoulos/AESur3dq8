@@ -46,26 +46,6 @@ The model takes 3 input parameters:
 
 The model outputs a complex gravitational waveform (2,2) mode with 2048 samples, representing the last ~2 solar masses of time before merger.
 
-## Model Architecture
-
-The model uses an autoencoder-based architecture:
-- **Encoder**: Maps waveforms to a 64-dimensional latent space
-- **Decoder**: Reconstructs waveforms from the latent space
-- **Parameter Network**: Maps physical parameters (q, s1z, s2z) to the latent space
-
-The amplitude and phase are modeled separately and combined to produce the complex waveform.
-
-## Citation
-
-If you use this model, please cite:
-
-```bibtex
-@article{AESur3dq8,
-  title={AESur3dq8: Autoencoder-based Surrogate Model for Gravitational Waveforms},
-  author={Theodoropoulos, Tasos},
-  year={2026}
-}
-```
 
 ## License
 

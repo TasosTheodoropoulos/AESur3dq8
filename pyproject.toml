@@ -18,6 +18,19 @@ dependencies = [
 plot = [
     "matplotlib>=3.7.0",
 ]
+training = [
+    "tensorflow>=2.10",
+    "scikit-learn>=1.0",
+    "pandas>=1.5",
+    "h5py>=3.0",
+    "matplotlib>=3.7.0",
+    "pycbc>=2.0",
+    "sxs>=2022.0",
+    "joblib>=1.2",
+]
+all = [
+    "aesur3dq8[plot,training]",
+]
 
 [project.scripts]
 aesur3dq8 = "aesur3dq8.cli:main"

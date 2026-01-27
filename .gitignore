@@ -44,6 +44,25 @@ uv.lock
 *.npz
 waveform.png
 
+# Training outputs
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.csv
+*.log
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.txt
+outputs/
+logs/
+checkpoints/
+models/
+
 # OS
 .DS_Store
 Thumbs.db

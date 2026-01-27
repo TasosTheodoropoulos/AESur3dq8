@@ -9,8 +9,11 @@ A fast neural network surrogate model for generating gravitational waveforms fro
 git clone https://github.com/TasosTheodoropoulos/AESur3dq8.git
 cd AESur3dq8
 
-# Install dependencies with uv
+# Install base dependencies (inference only)
 uv sync
+
+# With training dependencies
+uv sync --extra training
 ```
 
 ## Quick Start
@@ -46,6 +49,28 @@ The model takes 3 input parameters:
 
 The model outputs a complex gravitational waveform (2,2) mode with 2048 samples, representing the last ~2 solar masses of time before merger.
 
+## Training Your Own Model
+
+Training scripts are provided in `training_scripts/`. Run the full pipeline with:
+
+```bash
+uv run bash training_scripts/job_01.sh
+```
+
+Or run each step individually:
+
+```bash
+# 1. Train autoencoder
+uv run python training_scripts/ae_train.py -e 3000 -l 64 -b 1024
+
+# 2. Train full surrogate
+uv run python training_scripts/full_model_train.py -e 3000 -l 64 -b 1024
+
+# 3. Fine-tune on NR data
+uv run python training_scripts/fine_tuning.py -e 1000 --lr 0.00001
+```
+
+See `training_scripts/newest_utils.py` for the expected data format.
 
 ## License
 

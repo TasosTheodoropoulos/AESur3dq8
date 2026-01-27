@@ -96,29 +96,16 @@ class AESur3dq8:
         Convert physical parameters to model input format.
         
         Args:
-            q: Mass ratio (m1/m2, where m1 >= m2)
+            q: Mass ratio (m1/m2, where m1 >= m2), 1 <= q <= 8
             s1z: Spin of primary BH along angular momentum
             s2z: Spin of secondary BH along angular momentum
             
         Returns:
-            Array of [1/Mchirp_scaled, eta, chi_eff]
+            Array of [1/q, s1z, s2z] - the format expected by the trained model
         """
-        # Compute derived quantities (assuming total mass M = 100 M_sun)
-        M_total = 100.0
-        m1 = M_total * q / (1 + q)
-        m2 = M_total / (1 + q)
-        
-        # Symmetric mass ratio
-        eta = (m1 * m2) / (M_total ** 2)
-        
-        # Chirp mass
-        Mchirp = M_total * (eta ** 0.6)
-        
-        # Effective spin
-        chi_eff = (m1 * s1z + m2 * s2z) / M_total
-        
-        # Model expects [1/Mchirp, eta, chi_eff] (scaled)
-        return np.array([1.0 / Mchirp, eta, chi_eff], dtype=np.float32)
+        # Model was trained with params = [1/q, s1z, s2z]
+        # See full_model_train.py line 47: params_app[:, 0] = 1 / params_app[:, 0]
+        return np.array([1.0 / q, s1z, s2z], dtype=np.float32)
 
     @torch.no_grad()
     def generate(
@@ -158,40 +145,61 @@ class AESur3dq8:
         phase = self.model_phase(params_tensor).cpu().numpy()[0]
         
         # Reconstruct complex waveform
-        # Phase is stored normalized by self.norm
-        waveform = amplitude * np.exp(1j * phase * self.norm)
+        # Phase is stored as: phase_stored = -1 * unwrap(angle(h)) / norm
+        # To get original: h = amp * exp(1j * angle) = amp * exp(-1j * phase_stored * norm)
+        waveform = amplitude * np.exp(-1j * phase * self.norm)
         
         if return_components:
-            return amplitude, phase * self.norm, waveform
+            # Return the actual phase (not the stored negative phase)
+            return amplitude, -phase * self.norm, waveform
         return waveform
 
     @torch.no_grad()
     def generate_batch(
         self, 
-        params: np.ndarray
+        params: np.ndarray,
+        batch_size: int = 10000
     ) -> np.ndarray:
         """
         Generate waveforms for a batch of parameters.
         
         Args:
             params: Array of shape (N, 3) with columns [q, s1z, s2z]
+            batch_size: Maximum batch size for internal processing (default: 10000)
             
         Returns:
             Complex waveform array of shape (N, 2048)
         """
+        n_samples = len(params)
+        
         # Convert all parameters
         model_params = np.array([
             self._compute_params(p[0], p[1], p[2]) 
             for p in params
-        ])
+        ], dtype=np.float32)
         
-        params_tensor = torch.FloatTensor(model_params).to(self.device)
-        
-        # Run inference
-        amplitude = self.model_ampl(params_tensor).cpu().numpy()
-        phase = self.model_phase(params_tensor).cpu().numpy()
+        # Process in batches to avoid memory issues
+        if n_samples <= batch_size:
+            # Small enough to process in one go
+            params_tensor = torch.FloatTensor(model_params).to(self.device)
+            amplitude = self.model_ampl(params_tensor).cpu().numpy()
+            phase = self.model_phase(params_tensor).cpu().numpy()
+        else:
+            # Process in chunks
+            amplitude = np.empty((n_samples, 2048), dtype=np.float32)
+            phase = np.empty((n_samples, 2048), dtype=np.float32)
+            
+            for start_idx in range(0, n_samples, batch_size):
+                end_idx = min(start_idx + batch_size, n_samples)
+                batch_params = model_params[start_idx:end_idx]
+                params_tensor = torch.FloatTensor(batch_params).to(self.device)
+                
+                amplitude[start_idx:end_idx] = self.model_ampl(params_tensor).cpu().numpy()
+                phase[start_idx:end_idx] = self.model_phase(params_tensor).cpu().numpy()
         
         # Reconstruct complex waveforms
-        waveforms = amplitude * np.exp(1j * phase * self.norm)
+        # Phase is stored as: phase_stored = -1 * unwrap(angle(h)) / norm
+        # To get original: h = amp * exp(1j * angle) = amp * exp(-1j * phase_stored * norm)
+        waveforms = amplitude * np.exp(-1j * phase * self.norm)
         
         return waveforms

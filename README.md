@@ -34,7 +34,7 @@ from aesur3dq8 import AESur3dq8
 model = AESur3dq8()
 
 # Generate a waveform
-# Parameters: [1/Mchirp, eta, chi_eff]
+# Parameters: q, s1z, s2z
 waveform = model.generate(q=4.0, s1z=0.5, s2z=-0.3)
 ```
 

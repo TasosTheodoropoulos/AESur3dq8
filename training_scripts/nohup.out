@@ -1,0 +1,1289 @@
+nohup: no se tendrá en cuenta la entrada
+2026-04-22 16:44:26.812526: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+bash: /home/tasos/miniconda3/envs/myenv/lib/libtinfo.so.6: no version information available (required by bash)
+bash: /home/tasos/miniconda3/envs/myenv/lib/libtinfo.so.6: no version information available (required by bash)
+bash: /home/tasos/miniconda3/envs/myenv/lib/libtinfo.so.6: no version information available (required by bash)
+bash: /home/tasos/miniconda3/envs/myenv/lib/libtinfo.so.6: no version information available (required by bash)
+bash: /home/tasos/miniconda3/envs/myenv/lib/libtinfo.so.6: no version information available (required by bash)
+[I 2026-04-22 16:44:39,435] Using an existing study with name 'ae_optimization_study_deep' instead of creating a new one.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1776869081.103294 2256510 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22014 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090, pci bus id: 0000:01:00.0, compute capability: 8.9
+2026-04-22 16:44:45.429259: I external/local_xla/xla/service/service.cc:163] XLA service 0x760e78002430 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-04-22 16:44:45.429304: I external/local_xla/xla/service/service.cc:171]   StreamExecutor device (0): NVIDIA GeForce RTX 4090, Compute Capability 8.9
+2026-04-22 16:44:45.511718: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+2026-04-22 16:44:45.724550: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 91002
+2026-04-22 16:44:45.750610: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:45.751173: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:45.751591: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:45.751607: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:46.795800: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_396', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:44:47.202541: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 76 bytes spill stores, 76 bytes spill loads
+
+2026-04-22 16:44:47.315931: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:44:47.385540: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_634', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:44:47.401695: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_599', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:44:47.541808: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11116 bytes spill stores, 11308 bytes spill loads
+
+2026-04-22 16:44:47.640780: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:44:47.696835: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_547', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:44:47.979751: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:44:48.282437: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_560', 1416 bytes spill stores, 1368 bytes spill loads
+
+2026-04-22 16:44:48.331730: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 176 bytes spill stores, 176 bytes spill loads
+
+2026-04-22 16:44:48.334821: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 116 bytes spill stores, 116 bytes spill loads
+
+2026-04-22 16:44:48.350592: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:44:48.365114: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 1224 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 16:44:48.461753: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_362', 12300 bytes spill stores, 12388 bytes spill loads
+
+2026-04-22 16:44:48.739680: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 13028 bytes spill stores, 13144 bytes spill loads
+
+2026-04-22 16:44:49.171929: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_662', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 16:44:49.171975: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 2604 bytes spill stores, 2040 bytes spill loads
+
+2026-04-22 16:44:49.212597: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 84 bytes spill stores, 84 bytes spill loads
+
+2026-04-22 16:44:49.315642: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 13624 bytes spill stores, 13732 bytes spill loads
+
+2026-04-22 16:44:49.358679: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 220 bytes spill stores, 220 bytes spill loads
+
+2026-04-22 16:44:49.594092: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 10848 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 16:44:49.706770: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 92 bytes spill stores, 92 bytes spill loads
+
+2026-04-22 16:44:49.968060: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 2288 bytes spill stores, 1840 bytes spill loads
+
+2026-04-22 16:44:50.006906: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:44:50.030277: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 1876 bytes spill stores, 1876 bytes spill loads
+
+2026-04-22 16:44:50.231736: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 13500 bytes spill stores, 13460 bytes spill loads
+
+2026-04-22 16:44:50.290193: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_676', 2288 bytes spill stores, 1840 bytes spill loads
+
+2026-04-22 16:44:50.291833: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 13932 bytes spill stores, 13988 bytes spill loads
+
+2026-04-22 16:44:50.431709: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 13120 bytes spill stores, 13184 bytes spill loads
+
+2026-04-22 16:44:50.468313: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 1232 bytes spill stores, 1120 bytes spill loads
+
+2026-04-22 16:44:50.559426: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_676', 13516 bytes spill stores, 13640 bytes spill loads
+
+2026-04-22 16:44:50.600159: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_662', 13516 bytes spill stores, 13640 bytes spill loads
+
+2026-04-22 16:44:50.660266: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 12564 bytes spill stores, 13612 bytes spill loads
+
+I0000 00:00:1776869092.579031 2256813 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+[I 2026-04-22 16:44:54,190] Trial 9 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:44:59.619828: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.619874: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.619894: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.619940: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.619968: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620154: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620172: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620182: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620219: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620247: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620352: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620363: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620397: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:44:59.620411: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:45:00.249776: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_367', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:45:00.399578: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_560', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:45:00.618881: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_362', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:00.655704: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_367', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:45:00.972197: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_396', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:00.979009: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 132 bytes spill stores, 132 bytes spill loads
+
+2026-04-22 16:45:01.105701: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_391', 44 bytes spill stores, 44 bytes spill loads
+
+2026-04-22 16:45:01.270802: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:45:01.277604: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11108 bytes spill stores, 11300 bytes spill loads
+
+2026-04-22 16:45:01.596238: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_560', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:01.813485: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_560', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:45:01.916375: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_586', 220 bytes spill stores, 220 bytes spill loads
+
+2026-04-22 16:45:02.206117: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_634', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 16:45:02.553209: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_391', 68 bytes spill stores, 68 bytes spill loads
+
+2026-04-22 16:45:02.629389: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 64 bytes spill stores, 64 bytes spill loads
+
+2026-04-22 16:45:02.741088: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_547', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:45:03.051120: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 1684 bytes spill stores, 1876 bytes spill loads
+
+2026-04-22 16:45:03.057120: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 144 bytes spill stores, 144 bytes spill loads
+
+2026-04-22 16:45:03.358779: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:45:03.554690: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 64 bytes spill stores, 64 bytes spill loads
+
+2026-04-22 16:45:03.668559: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 1224 bytes spill stores, 1180 bytes spill loads
+
+2026-04-22 16:45:03.948771: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 1100 bytes spill stores, 1164 bytes spill loads
+
+2026-04-22 16:45:04.093110: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 912 bytes spill stores, 752 bytes spill loads
+
+2026-04-22 16:45:04.274579: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 432 bytes spill stores, 432 bytes spill loads
+
+2026-04-22 16:45:04.306108: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:45:04.311186: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 11484 bytes spill stores, 11624 bytes spill loads
+
+2026-04-22 16:45:04.334297: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 13932 bytes spill stores, 13988 bytes spill loads
+
+2026-04-22 16:45:04.365765: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 76 bytes spill stores, 76 bytes spill loads
+
+2026-04-22 16:45:04.384356: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 2604 bytes spill stores, 2040 bytes spill loads
+
+2026-04-22 16:45:04.444409: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 172 bytes spill stores, 172 bytes spill loads
+
+2026-04-22 16:45:04.522877: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 116 bytes spill stores, 116 bytes spill loads
+
+2026-04-22 16:45:04.692710: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 144 bytes spill stores, 144 bytes spill loads
+
+2026-04-22 16:45:04.878701: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 204 bytes spill stores, 204 bytes spill loads
+
+2026-04-22 16:45:05.157059: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 220 bytes spill stores, 220 bytes spill loads
+
+2026-04-22 16:45:05.217476: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 140 bytes spill stores, 140 bytes spill loads
+
+2026-04-22 16:45:05.333995: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 1232 bytes spill stores, 1120 bytes spill loads
+
+2026-04-22 16:45:05.365324: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 3128 bytes spill stores, 2620 bytes spill loads
+
+2026-04-22 16:45:05.404547: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 40 bytes spill stores, 40 bytes spill loads
+
+2026-04-22 16:45:05.412941: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:45:05.500000: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 184 bytes spill stores, 184 bytes spill loads
+
+2026-04-22 16:45:05.545152: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:05.628110: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:45:05.690569: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 60 bytes spill stores, 60 bytes spill loads
+
+2026-04-22 16:45:05.786989: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 32 bytes spill stores, 32 bytes spill loads
+
+2026-04-22 16:45:05.788155: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 2088 bytes spill stores, 2124 bytes spill loads
+
+2026-04-22 16:45:05.793879: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 2288 bytes spill stores, 1840 bytes spill loads
+
+2026-04-22 16:45:05.947520: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 1896 bytes spill stores, 1584 bytes spill loads
+
+2026-04-22 16:45:05.957233: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 1124 bytes spill stores, 1028 bytes spill loads
+
+2026-04-22 16:45:06.018693: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 13200 bytes spill stores, 13100 bytes spill loads
+
+2026-04-22 16:45:06.061056: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 32 bytes spill stores, 32 bytes spill loads
+
+2026-04-22 16:45:06.436591: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 4596 bytes spill stores, 4660 bytes spill loads
+
+2026-04-22 16:45:06.642638: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 13336 bytes spill stores, 13448 bytes spill loads
+
+2026-04-22 16:45:06.671576: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 15424 bytes spill stores, 15544 bytes spill loads
+
+[I 2026-04-22 16:45:15,110] Trial 10 pruned. Trial was pruned at epoch 8.
+2026-04-22 16:45:19.835125: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:45:19.835201: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:45:19.835505: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:45:19.835547: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:45:21.020671: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:45:21.023570: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:45:21.235679: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 528 bytes spill stores, 396 bytes spill loads
+
+2026-04-22 16:45:21.349759: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:21.367621: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:21.512815: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:45:21.534602: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 10848 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 16:45:21.692537: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:45:21.712747: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:45:21.814451: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 16:45:21.965970: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:45:21.992681: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:45:22.136700: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:45:22.242067: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11408 bytes spill stores, 11368 bytes spill loads
+
+2026-04-22 16:45:22.244827: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:45:22.488722: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11324 bytes spill stores, 11564 bytes spill loads
+
+2026-04-22 16:45:22.507953: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11540 bytes spill stores, 12740 bytes spill loads
+
+[I 2026-04-22 16:45:27,869] Trial 11 pruned. Trial was pruned at epoch 3.
+2026-04-22 16:54:14.284305: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.284351: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.284361: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.284382: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.284391: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.284407: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:14.973864: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_34', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:14.986767: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_56', 40 bytes spill stores, 40 bytes spill loads
+
+2026-04-22 16:54:15.720622: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_45', 36 bytes spill stores, 44 bytes spill loads
+
+2026-04-22 16:54:15.970511: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_82', 384 bytes spill stores, 384 bytes spill loads
+
+2026-04-22 16:54:15.989072: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_93', 60 bytes spill stores, 60 bytes spill loads
+
+Approximant data loaded successfully.
+Waves shape: (102400, 2048), Params shape: (102400, 4), Param keys: ['mass_ratio' 'total_mass' 'chi_1' 'chi_2']
+SXS data loaded successfully.
+Waves shape: 377, Params shape: 377, Names: ['SXS:BBH:0060' 'SXS:BBH:0175' 'SXS:BBH:0188' 'SXS:BBH:0192'
+ 'SXS:BBH:0194']
+[0.13983142 0.08345563 0.18653199] [ 1.99913112e-01 -4.99548684e-01  3.75122433e-07]
+38 10240
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m15:46[0m 3s/step[1m 20/320[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 3ms/step  [1m 72/320[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step[1m136/320[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m0s[0m 1ms/step[1m197/320[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 1ms/step[1m260/320[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 974us/step[1m312/320[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 974us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 1ms/step  
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m9:31[0m 2s/step[1m 50/320[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step [1m111/320[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m0s[0m 916us/step[1m174/320[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 873us/step[1m237/320[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m0s[0m 855us/step[1m298/320[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 850us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 896us/step
+[I 2026-04-22 16:54:22,997] Trial 12 finished with value: 0.4608215093612671 and parameters: {'latent_dim': 7, 'neurons_unit': 71, 'activation': 'leaky_relu', 'regulariser': 0.00029474988146869704, 'learning_rate': 0.0026507042269186512}. Best is trial 0 with value: 0.021489975973963737.
+2026-04-22 16:54:29.093396: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:29.104887: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:29.250335: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:54:29.383009: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:54:29.577224: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:54:29.618695: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:29.652230: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 1376 bytes spill stores, 1312 bytes spill loads
+
+2026-04-22 16:54:29.814487: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:54:29.827459: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:54:29.957791: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:54:30.044983: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 1380 bytes spill stores, 1316 bytes spill loads
+
+2026-04-22 16:54:30.080008: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:54:30.098512: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:54:30.148410: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 1416 bytes spill stores, 1368 bytes spill loads
+
+2026-04-22 16:54:30.190230: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 10848 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 16:54:30.256078: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:54:30.274077: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:54:30.295344: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:54:30.390587: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:54:30.624396: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 9668 bytes spill stores, 10004 bytes spill loads
+
+2026-04-22 16:54:30.675818: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11540 bytes spill stores, 11844 bytes spill loads
+
+2026-04-22 16:54:30.797042: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11540 bytes spill stores, 12740 bytes spill loads
+
+[I 2026-04-22 16:54:33,723] Trial 13 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:54:38.569981: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:38.570052: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:38.570380: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:38.570412: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:38.570666: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:38.570680: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:39.316784: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 44 bytes spill stores, 44 bytes spill loads
+
+2026-04-22 16:54:39.364364: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 44 bytes spill stores, 44 bytes spill loads
+
+2026-04-22 16:54:39.644040: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 304 bytes spill stores, 304 bytes spill loads
+
+2026-04-22 16:54:39.731165: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:54:39.734689: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:39.979060: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:54:40.267802: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 60 bytes spill stores, 60 bytes spill loads
+
+2026-04-22 16:54:40.554748: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:54:40.584208: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:54:40.730804: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:54:41.236704: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:54:41.236829: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 384 bytes spill stores, 384 bytes spill loads
+
+2026-04-22 16:54:41.255408: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:41.673046: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 9304 bytes spill stores, 9328 bytes spill loads
+
+2026-04-22 16:54:41.800893: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 304 bytes spill stores, 304 bytes spill loads
+
+2026-04-22 16:54:41.807811: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11412 bytes spill stores, 11372 bytes spill loads
+
+2026-04-22 16:54:41.850770: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 108 bytes spill stores, 108 bytes spill loads
+
+2026-04-22 16:54:41.891373: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 660 bytes spill stores, 660 bytes spill loads
+
+2026-04-22 16:54:42.000823: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:54:42.121636: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:42.233596: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:54:42.245704: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 52 bytes spill stores, 52 bytes spill loads
+
+2026-04-22 16:54:42.646643: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:54:42.738316: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11540 bytes spill stores, 11844 bytes spill loads
+
+2026-04-22 16:54:42.788160: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:54:42.843339: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 10848 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 16:54:42.986801: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11540 bytes spill stores, 12740 bytes spill loads
+
+2026-04-22 16:54:43.109054: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11324 bytes spill stores, 11564 bytes spill loads
+
+2026-04-22 16:54:43.833888: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 13652 bytes spill stores, 14432 bytes spill loads
+
+[I 2026-04-22 16:54:47,456] Trial 14 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:54:52.291249: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291288: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291321: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291339: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291534: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291549: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291578: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291596: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291764: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.291816: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:54:52.833576: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_379', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:54:52.972728: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:54:53.634366: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:54:53.721499: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:54:53.813855: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:54:54.020196: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:54:54.141472: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:54:54.403697: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:54:54.640839: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11480 bytes spill stores, 11620 bytes spill loads
+
+2026-04-22 16:54:54.776797: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 1396 bytes spill stores, 1408 bytes spill loads
+
+2026-04-22 16:54:54.905154: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 40 bytes spill stores, 40 bytes spill loads
+
+2026-04-22 16:54:55.197724: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 44 bytes spill stores, 44 bytes spill loads
+
+2026-04-22 16:54:55.324693: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 140 bytes spill stores, 140 bytes spill loads
+
+2026-04-22 16:54:55.692451: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:54:55.728067: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:54:56.075391: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 424 bytes spill stores, 424 bytes spill loads
+
+2026-04-22 16:54:56.082692: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:54:56.153777: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 8808 bytes spill stores, 8932 bytes spill loads
+
+2026-04-22 16:54:56.260901: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11348 bytes spill stores, 11276 bytes spill loads
+
+2026-04-22 16:54:56.335826: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:54:56.590859: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 1180 bytes spill stores, 1180 bytes spill loads
+
+2026-04-22 16:54:56.613302: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 244 bytes spill stores, 244 bytes spill loads
+
+2026-04-22 16:54:56.630329: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:54:56.701855: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 168 bytes spill stores, 168 bytes spill loads
+
+2026-04-22 16:54:57.059610: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11788 bytes spill stores, 12940 bytes spill loads
+
+[I 2026-04-22 16:55:01,202] Trial 15 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:55:06.583999: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_438', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:55:06.746706: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_405', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:06.810004: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:07.120644: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:07.356188: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:07.422024: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:07.504006: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:55:07.527740: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:55:07.542290: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:07.660836: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:07.664869: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 1668 bytes spill stores, 1344 bytes spill loads
+
+2026-04-22 16:55:07.795836: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:07.899206: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:07.928627: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:08.074426: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:08.264687: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:55:08.299956: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:55:08.364526: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:08.365579: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:55:08.451955: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 9668 bytes spill stores, 10004 bytes spill loads
+
+2026-04-22 16:55:08.631528: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11540 bytes spill stores, 11844 bytes spill loads
+
+2026-04-22 16:55:08.730458: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11204 bytes spill stores, 11464 bytes spill loads
+
+[I 2026-04-22 16:55:11,411] Trial 16 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:55:16.383553: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:16.384030: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:16.384377: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:16.384392: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:17.620438: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 1668 bytes spill stores, 1344 bytes spill loads
+
+2026-04-22 16:55:17.741813: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 1216 bytes spill stores, 1168 bytes spill loads
+
+2026-04-22 16:55:18.024941: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:55:18.071861: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11020 bytes spill stores, 11284 bytes spill loads
+
+2026-04-22 16:55:18.091676: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_405', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:18.283496: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 884 bytes spill stores, 884 bytes spill loads
+
+2026-04-22 16:55:18.390744: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 84 bytes spill stores, 84 bytes spill loads
+
+2026-04-22 16:55:18.432878: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 116 bytes spill stores, 116 bytes spill loads
+
+2026-04-22 16:55:18.446754: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:18.503078: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:55:18.627769: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_379', 9296 bytes spill stores, 10664 bytes spill loads
+
+2026-04-22 16:55:19.002686: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:55:19.048842: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 888 bytes spill stores, 888 bytes spill loads
+
+2026-04-22 16:55:19.073184: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 1224 bytes spill stores, 1176 bytes spill loads
+
+2026-04-22 16:55:19.104916: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:19.115858: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_438', 9160 bytes spill stores, 10464 bytes spill loads
+
+2026-04-22 16:55:19.385142: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:19.682950: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 10792 bytes spill stores, 10932 bytes spill loads
+
+2026-04-22 16:55:19.778763: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:19.805818: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:55:19.927690: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:19.933249: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:20.079779: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 9156 bytes spill stores, 10868 bytes spill loads
+
+2026-04-22 16:55:20.127717: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:20.213139: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:55:20.226320: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 11868 bytes spill stores, 12148 bytes spill loads
+
+2026-04-22 16:55:20.288176: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 11484 bytes spill stores, 11624 bytes spill loads
+
+2026-04-22 16:55:20.322605: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:55:20.389636: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 772 bytes spill stores, 772 bytes spill loads
+
+2026-04-22 16:55:20.621137: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 1000 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 16:55:20.642998: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11324 bytes spill stores, 11564 bytes spill loads
+
+2026-04-22 16:55:20.905341: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 12452 bytes spill stores, 14060 bytes spill loads
+
+2026-04-22 16:55:20.935433: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 10852 bytes spill stores, 11204 bytes spill loads
+
+2026-04-22 16:55:21.033915: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 11580 bytes spill stores, 11516 bytes spill loads
+
+2026-04-22 16:55:21.084153: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11580 bytes spill stores, 11516 bytes spill loads
+
+[I 2026-04-22 16:55:24,443] Trial 17 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:55:29.639281: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:29.639359: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:29.639770: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:29.639805: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:29.640107: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:29.640118: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:30.007541: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_586', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:30.491498: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_547', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:55:30.603749: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_386', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:30.667759: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_599', 272 bytes spill stores, 268 bytes spill loads
+
+2026-04-22 16:55:30.716295: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_377', 96 bytes spill stores, 96 bytes spill loads
+
+2026-04-22 16:55:31.100251: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:31.124832: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_386', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:31.223957: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:55:31.314592: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_634', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:31.365745: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_647', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:31.654687: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_599', 528 bytes spill stores, 396 bytes spill loads
+
+2026-04-22 16:55:31.769078: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_621', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 16:55:32.029474: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 10848 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 16:55:32.123929: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:32.457747: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 184 bytes spill stores, 184 bytes spill loads
+
+2026-04-22 16:55:32.465709: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 2288 bytes spill stores, 1840 bytes spill loads
+
+2026-04-22 16:55:32.548935: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_662', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 16:55:32.973358: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_621', 528 bytes spill stores, 396 bytes spill loads
+
+2026-04-22 16:55:33.499690: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 160 bytes spill stores, 160 bytes spill loads
+
+2026-04-22 16:55:33.634726: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 152 bytes spill stores, 152 bytes spill loads
+
+2026-04-22 16:55:33.677174: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 84 bytes spill stores, 84 bytes spill loads
+
+2026-04-22 16:55:33.740014: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 20 bytes spill stores, 20 bytes spill loads
+
+2026-04-22 16:55:33.919677: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:55:34.112348: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 1224 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 16:55:34.140765: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:34.401747: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 384 bytes spill stores, 384 bytes spill loads
+
+2026-04-22 16:55:34.516944: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_676', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 16:55:34.544254: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 60 bytes spill stores, 60 bytes spill loads
+
+2026-04-22 16:55:34.614234: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 108 bytes spill stores, 108 bytes spill loads
+
+2026-04-22 16:55:34.621679: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 13120 bytes spill stores, 13184 bytes spill loads
+
+2026-04-22 16:55:34.642431: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_662', 13512 bytes spill stores, 13464 bytes spill loads
+
+2026-04-22 16:55:34.705362: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 1476 bytes spill stores, 1428 bytes spill loads
+
+2026-04-22 16:55:34.744343: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 3436 bytes spill stores, 3468 bytes spill loads
+
+2026-04-22 16:55:34.746621: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 13376 bytes spill stores, 13440 bytes spill loads
+
+2026-04-22 16:55:34.892144: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_676', 13624 bytes spill stores, 13732 bytes spill loads
+
+2026-04-22 16:55:35.110387: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 716 bytes spill stores, 664 bytes spill loads
+
+2026-04-22 16:55:35.384608: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 13652 bytes spill stores, 14432 bytes spill loads
+
+[I 2026-04-22 16:55:39,003] Trial 18 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:55:45.129823: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:45.363322: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:45.457321: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:45.668184: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:45.850768: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:45.886752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:55:45.890473: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:45.904745: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:46.089791: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:46.248757: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:55:46.471694: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:46.601709: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:46.636813: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:55:46.645094: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:46.667920: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:46.678090: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:55:46.706063: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:46.749209: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 968 bytes spill stores, 968 bytes spill loads
+
+2026-04-22 16:55:46.752011: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:46.908469: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:46.938140: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 1668 bytes spill stores, 1344 bytes spill loads
+
+2026-04-22 16:55:47.020752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 1284 bytes spill stores, 1284 bytes spill loads
+
+2026-04-22 16:55:47.078859: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:55:47.278207: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11540 bytes spill stores, 11844 bytes spill loads
+
+2026-04-22 16:55:47.351040: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:55:47.396589: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 9308 bytes spill stores, 10216 bytes spill loads
+
+2026-04-22 16:55:47.431106: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 9668 bytes spill stores, 10004 bytes spill loads
+
+[I 2026-04-22 16:55:50,377] Trial 19 pruned. Trial was pruned at epoch 1.
+2026-04-22 16:55:55.279635: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:55.280080: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:55.280416: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:55.280430: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:55:55.696903: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:55.747512: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:55.847057: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:56.440759: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:56.747300: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:55:56.884598: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 16:55:56.919219: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:56.920722: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:55:56.961800: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 1244 bytes spill stores, 1172 bytes spill loads
+
+2026-04-22 16:55:57.193629: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:57.231695: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 16:55:57.306344: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:55:57.477280: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_618', 1668 bytes spill stores, 1344 bytes spill loads
+
+2026-04-22 16:55:57.571050: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 528 bytes spill stores, 396 bytes spill loads
+
+2026-04-22 16:55:57.747731: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_702', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:55:57.917925: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:58.176801: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_736', 9668 bytes spill stores, 10004 bytes spill loads
+
+2026-04-22 16:55:58.377752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 16:55:58.635347: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 208 bytes spill stores, 208 bytes spill loads
+
+2026-04-22 16:55:58.653752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 612 bytes spill stores, 612 bytes spill loads
+
+2026-04-22 16:55:58.655049: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:55:58.780258: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:55:58.871951: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:55:58.886314: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:55:58.931505: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 200 bytes spill stores, 200 bytes spill loads
+
+2026-04-22 16:55:58.974717: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 520 bytes spill stores, 520 bytes spill loads
+
+2026-04-22 16:55:59.003662: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:55:59.123557: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 9308 bytes spill stores, 10216 bytes spill loads
+
+2026-04-22 16:55:59.272269: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_746', 11540 bytes spill stores, 11844 bytes spill loads
+
+2026-04-22 16:55:59.304857: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11204 bytes spill stores, 11464 bytes spill loads
+
+2026-04-22 16:55:59.454665: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 13480 bytes spill stores, 13552 bytes spill loads
+
+[I 2026-04-22 16:56:02,451] Trial 20 pruned. Trial was pruned at epoch 0.
+2026-04-22 16:56:08.132334: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132404: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132426: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132661: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132697: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132717: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132885: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:08.132936: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:09.300745: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 16:56:09.435659: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:56:09.673477: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:56:09.689042: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_427', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:56:09.801892: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:56:09.826087: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:56:09.839652: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11136 bytes spill stores, 11328 bytes spill loads
+
+2026-04-22 16:56:09.960685: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:56:10.174978: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 256 bytes spill stores, 256 bytes spill loads
+
+2026-04-22 16:56:10.292084: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:56:10.349942: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11576 bytes spill stores, 11512 bytes spill loads
+
+2026-04-22 16:56:10.628237: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11484 bytes spill stores, 11624 bytes spill loads
+
+2026-04-22 16:56:10.671919: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:56:11.067001: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:56:11.202345: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 16:56:11.249371: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 16:56:11.535710: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 948 bytes spill stores, 948 bytes spill loads
+
+2026-04-22 16:56:11.599559: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 16:56:11.627999: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 11624 bytes spill stores, 11444 bytes spill loads
+
+2026-04-22 16:56:11.764307: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11580 bytes spill stores, 11516 bytes spill loads
+
+2026-04-22 16:56:11.911894: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 9080 bytes spill stores, 10828 bytes spill loads
+
+[I 2026-04-22 16:56:16,144] Trial 21 pruned. Trial was pruned at epoch 1.
+2026-04-22 16:56:21.317359: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317412: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317445: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317464: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317670: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317689: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317718: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317736: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317888: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.317937: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 16:56:21.731742: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 16:56:22.313939: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 16:56:22.560553: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11116 bytes spill stores, 11308 bytes spill loads
+
+2026-04-22 16:56:22.608260: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 16:56:23.159423: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 84 bytes spill stores, 84 bytes spill loads
+
+2026-04-22 16:56:23.234862: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 16:56:23.251378: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 404 bytes spill stores, 404 bytes spill loads
+
+2026-04-22 16:56:23.897215: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 16:56:24.083113: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11788 bytes spill stores, 12940 bytes spill loads
+
+2026-04-22 16:56:24.086486: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 1284 bytes spill stores, 1284 bytes spill loads
+
+2026-04-22 16:56:24.196338: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 16:56:24.374879: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 1860 bytes spill stores, 1860 bytes spill loads
+
+2026-04-22 16:56:24.446892: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 16:56:24.763467: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 16:56:24.823488: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 8376 bytes spill stores, 8696 bytes spill loads
+
+2026-04-22 16:56:24.930066: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 76 bytes spill stores, 76 bytes spill loads
+
+2026-04-22 16:56:25.154530: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11480 bytes spill stores, 11620 bytes spill loads
+
+2026-04-22 16:56:25.585460: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 9836 bytes spill stores, 10048 bytes spill loads
+
+2026-04-22 17:04:53.385169: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:04:53.385224: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:04:53.385290: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:04:53.385306: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:04:53.873373: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_34', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:04:54.132745: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_56', 4 bytes spill stores, 4 bytes spill loads
+
+Reconstruction mismatch: [0.37391943 0.37486142 0.19468975 ... 0.33452147 0.05210119 0.28933036]
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m10:44[0m 2s/step[1m 44/320[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step  [1m104/320[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m0s[0m 980us/step[1m164/320[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 928us/step[1m219/320[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m0s[0m 925us/step[1m272/320[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 930us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 988us/step
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m4:56[0m 928ms/step[1m 51/320[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step    [1m120/320[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m0s[0m 845us/step[1m190/320[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m0s[0m 797us/step[1m258/320[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 782us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 802us/step
+[I 2026-04-22 17:05:00,072] Trial 22 finished with value: 0.008120994083583355 and parameters: {'latent_dim': 8, 'neurons_unit': 46, 'activation': 'leaky_relu', 'regulariser': 0.0006263703276454206, 'learning_rate': 0.0008632861176926835}. Best is trial 22 with value: 0.008120994083583355.
+2026-04-22 17:05:05.966417: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966460: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966493: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966509: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966705: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966721: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966756: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966772: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966914: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:05.966964: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:05:06.337780: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:05:06.884773: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:05:07.159072: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 17:05:07.475683: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:05:07.558235: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 140 bytes spill stores, 140 bytes spill loads
+
+2026-04-22 17:05:07.748437: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:05:07.823680: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11116 bytes spill stores, 11308 bytes spill loads
+
+2026-04-22 17:05:07.882315: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:05:08.101127: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:05:08.829214: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 17:05:09.352135: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 1180 bytes spill stores, 1180 bytes spill loads
+
+2026-04-22 17:05:09.772768: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:05:09.783754: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:05:09.956351: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 1396 bytes spill stores, 1408 bytes spill loads
+
+2026-04-22 17:05:09.956914: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 380 bytes spill stores, 288 bytes spill loads
+
+2026-04-22 17:05:10.022260: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11348 bytes spill stores, 11276 bytes spill loads
+
+2026-04-22 17:05:10.111881: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11480 bytes spill stores, 11620 bytes spill loads
+
+2026-04-22 17:05:10.158724: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 224 bytes spill stores, 224 bytes spill loads
+
+2026-04-22 17:05:10.176183: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11788 bytes spill stores, 12940 bytes spill loads
+
+2026-04-22 17:05:10.197097: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 40 bytes spill stores, 40 bytes spill loads
+
+2026-04-22 17:05:10.227200: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 17:05:10.640970: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 8808 bytes spill stores, 8932 bytes spill loads
+
+2026-04-22 17:13:32.770626: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:32.770703: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:32.770766: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:32.770779: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:33.248023: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_115', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:13:33.393479: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_34', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:13:33.522684: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_93', 16 bytes spill stores, 16 bytes spill loads
+
+2026-04-22 17:13:33.746269: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_45', 20 bytes spill stores, 20 bytes spill loads
+
+2026-04-22 17:13:33.758894: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_93', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:13:33.851516: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_93', 4 bytes spill stores, 4 bytes spill loads
+
+Reconstruction mismatch: [0.01650208 0.00575584 0.00158668 ... 0.00128257 0.00125927 0.00465852]
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m11:28[0m 2s/step[1m 21/320[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 3ms/step  [1m 69/320[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step[1m130/320[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m0s[0m 1ms/step[1m193/320[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 1ms/step[1m257/320[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 983us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 991us/step
+[1m  1/320[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m5:09[0m 970ms/step[1m 44/320[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 1ms/step    [1m113/320[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m0s[0m 900us/step[1m185/320[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m0s[0m 822us/step[1m254/320[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 796us/step[1m320/320[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 824us/step
+[I 2026-04-22 17:13:40,387] Trial 23 finished with value: 0.03509373217821121 and parameters: {'latent_dim': 14, 'neurons_unit': 33, 'activation': 'leaky_relu', 'regulariser': 0.005295634504317537, 'learning_rate': 0.0009068594744362647}. Best is trial 22 with value: 0.008120994083583355.
+2026-04-22 17:13:46.597925: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.597989: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598035: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598057: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598266: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598284: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598316: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598336: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598485: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:46.598539: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:13:47.852061: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:13:48.015743: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11000 bytes spill stores, 11192 bytes spill loads
+
+2026-04-22 17:13:48.336146: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 17:13:48.483189: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:13:48.565638: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:13:48.993770: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 17:13:49.449033: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:13:49.853023: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11480 bytes spill stores, 11620 bytes spill loads
+
+2026-04-22 17:13:49.904806: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:13:49.926631: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 1156 bytes spill stores, 1156 bytes spill loads
+
+2026-04-22 17:13:49.988678: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 948 bytes spill stores, 948 bytes spill loads
+
+2026-04-22 17:13:49.993210: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:13:50.052423: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 17:13:50.074803: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:13:50.224355: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 11624 bytes spill stores, 11444 bytes spill loads
+
+2026-04-22 17:13:50.257955: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 17:13:50.360333: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 9080 bytes spill stores, 10828 bytes spill loads
+
+2026-04-22 17:13:50.639621: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11576 bytes spill stores, 11512 bytes spill loads
+
+[I 2026-04-22 17:13:55,780] Trial 24 pruned. Trial was pruned at epoch 0.
+2026-04-22 17:14:01.135720: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:01.135793: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:01.136090: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:01.136124: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:01.808564: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:02.103780: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:14:02.133688: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:14:02.251711: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:02.358225: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:14:02.404339: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:14:02.718605: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 528 bytes spill stores, 396 bytes spill loads
+
+2026-04-22 17:14:02.820804: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 17:14:02.964689: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_648', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:03.255361: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 17:14:03.267121: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:03.267770: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 904 bytes spill stores, 904 bytes spill loads
+
+2026-04-22 17:14:03.300437: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 17:14:03.509289: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11408 bytes spill stores, 11368 bytes spill loads
+
+2026-04-22 17:14:03.513714: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 17:14:03.599500: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11540 bytes spill stores, 12740 bytes spill loads
+
+2026-04-22 17:14:03.600560: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 17:14:03.722793: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11324 bytes spill stores, 11564 bytes spill loads
+
+2026-04-22 17:14:03.875168: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 10848 bytes spill stores, 11200 bytes spill loads
+
+[I 2026-04-22 17:14:07,376] Trial 25 pruned. Trial was pruned at epoch 0.
+2026-04-22 17:14:12.246597: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.246641: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.246654: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.246709: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.246741: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.246874: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247000: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247011: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247019: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247028: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247037: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:12.247058: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:13.130651: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_372', 32 bytes spill stores, 32 bytes spill loads
+
+2026-04-22 17:14:13.139692: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 192 bytes spill stores, 192 bytes spill loads
+
+2026-04-22 17:14:13.228713: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_391', 32 bytes spill stores, 32 bytes spill loads
+
+2026-04-22 17:14:13.505427: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_362', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:13.605433: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_367', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:13.620000: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:13.918150: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11008 bytes spill stores, 11200 bytes spill loads
+
+2026-04-22 17:14:14.108950: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:14.189781: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 17:14:14.237751: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 76 bytes spill stores, 76 bytes spill loads
+
+2026-04-22 17:14:14.606867: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 192 bytes spill stores, 192 bytes spill loads
+
+2026-04-22 17:14:14.701756: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:14.787630: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_372', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:14.853585: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 17:14:15.065750: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_547', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:14:15.095749: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 32 bytes spill stores, 32 bytes spill loads
+
+2026-04-22 17:14:15.127444: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 1224 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 17:14:15.155796: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 11484 bytes spill stores, 11624 bytes spill loads
+
+2026-04-22 17:14:15.227852: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 17:14:15.246739: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 17:14:15.335751: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 388 bytes spill stores, 388 bytes spill loads
+
+2026-04-22 17:14:15.358686: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 252 bytes spill stores, 252 bytes spill loads
+
+2026-04-22 17:14:15.619738: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 17:14:15.705816: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_660', 1048 bytes spill stores, 1048 bytes spill loads
+
+2026-04-22 17:14:16.201018: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_396', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:16.247267: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 192 bytes spill stores, 192 bytes spill loads
+
+2026-04-22 17:14:16.358169: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 17:14:16.481715: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_391', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:16.503812: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 176 bytes spill stores, 176 bytes spill loads
+
+2026-04-22 17:14:16.734663: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 160 bytes spill stores, 160 bytes spill loads
+
+2026-04-22 17:14:16.859344: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 2288 bytes spill stores, 1840 bytes spill loads
+
+2026-04-22 17:14:17.035773: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:17.232757: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 1204 bytes spill stores, 980 bytes spill loads
+
+2026-04-22 17:14:17.400410: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 1224 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 17:14:17.494751: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 160 bytes spill stores, 160 bytes spill loads
+
+2026-04-22 17:14:17.497775: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_586', 100 bytes spill stores, 100 bytes spill loads
+
+2026-04-22 17:14:17.505512: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 180 bytes spill stores, 180 bytes spill loads
+
+2026-04-22 17:14:17.587039: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 1884 bytes spill stores, 1576 bytes spill loads
+
+2026-04-22 17:14:17.617736: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 2192 bytes spill stores, 1744 bytes spill loads
+
+2026-04-22 17:14:17.755265: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:17.817603: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:17.885044: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:17.931686: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 116 bytes spill stores, 116 bytes spill loads
+
+2026-04-22 17:14:17.979084: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:18.011035: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 160 bytes spill stores, 160 bytes spill loads
+
+2026-04-22 17:14:18.024750: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_670', 13240 bytes spill stores, 14356 bytes spill loads
+
+2026-04-22 17:14:18.076894: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 60 bytes spill stores, 60 bytes spill loads
+
+2026-04-22 17:14:18.085305: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_666', 13656 bytes spill stores, 13620 bytes spill loads
+
+2026-04-22 17:14:18.162954: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 14916 bytes spill stores, 14976 bytes spill loads
+
+2026-04-22 17:14:18.305562: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 84 bytes spill stores, 84 bytes spill loads
+
+2026-04-22 17:14:18.395086: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 192 bytes spill stores, 192 bytes spill loads
+
+2026-04-22 17:14:18.500371: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_664', 13656 bytes spill stores, 13620 bytes spill loads
+
+2026-04-22 17:14:18.573016: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_674', 2892 bytes spill stores, 2368 bytes spill loads
+
+2026-04-22 17:14:18.609588: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 1224 bytes spill stores, 1000 bytes spill loads
+
+2026-04-22 17:14:18.655077: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_678', 13336 bytes spill stores, 13448 bytes spill loads
+
+2026-04-22 17:14:18.750357: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 876 bytes spill stores, 764 bytes spill loads
+
+2026-04-22 17:14:18.977488: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_668', 13240 bytes spill stores, 13188 bytes spill loads
+
+2026-04-22 17:14:19.124559: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_672', 13656 bytes spill stores, 13620 bytes spill loads
+
+[I 2026-04-22 17:14:23,740] Trial 26 pruned. Trial was pruned at epoch 0.
+2026-04-22 17:14:28.856328: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856380: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856409: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856676: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856691: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856715: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856933: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:28.856945: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:29.136032: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_368', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:29.303736: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 16 bytes spill stores, 16 bytes spill loads
+
+2026-04-22 17:14:29.487743: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_401', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:14:30.086578: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 10836 bytes spill stores, 11024 bytes spill loads
+
+2026-04-22 17:14:30.145045: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:14:30.384641: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 17:14:30.511567: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_717', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:30.777752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 304 bytes spill stores, 304 bytes spill loads
+
+2026-04-22 17:14:31.123794: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:14:31.129718: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:14:31.447553: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_734', 11580 bytes spill stores, 11516 bytes spill loads
+
+2026-04-22 17:14:31.553128: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 224 bytes spill stores, 224 bytes spill loads
+
+2026-04-22 17:14:31.554375: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11484 bytes spill stores, 11624 bytes spill loads
+
+2026-04-22 17:14:32.024128: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 108 bytes spill stores, 108 bytes spill loads
+
+2026-04-22 17:14:32.169735: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 304 bytes spill stores, 304 bytes spill loads
+
+2026-04-22 17:14:32.214088: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_663', 272 bytes spill stores, 268 bytes spill loads
+
+2026-04-22 17:14:32.351752: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_449', 4 bytes spill stores, 4 bytes spill loads
+
+2026-04-22 17:14:32.413915: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 80 bytes spill stores, 80 bytes spill loads
+
+2026-04-22 17:14:32.630823: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11788 bytes spill stores, 12940 bytes spill loads
+
+2026-04-22 17:14:32.648440: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_748', 11580 bytes spill stores, 11516 bytes spill loads
+
+2026-04-22 17:14:32.857273: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 52 bytes spill stores, 52 bytes spill loads
+
+2026-04-22 17:14:32.922761: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 17:14:33.103317: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 17:14:33.187244: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 140 bytes spill stores, 140 bytes spill loads
+
+2026-04-22 17:14:33.288604: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:33.326441: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 1288 bytes spill stores, 1288 bytes spill loads
+
+2026-04-22 17:14:33.351406: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 400 bytes spill stores, 400 bytes spill loads
+
+2026-04-22 17:14:33.603794: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 660 bytes spill stores, 660 bytes spill loads
+
+2026-04-22 17:14:34.136091: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 9160 bytes spill stores, 9304 bytes spill loads
+
+[I 2026-04-22 17:14:38,577] Trial 27 pruned. Trial was pruned at epoch 0.
+2026-04-22 17:14:43.353111: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353153: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353195: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353212: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353412: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353427: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353457: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353473: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353615: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:43.353724: I external/local_xla/xla/service/gpu/autotuning/dot_search_space.cc:208] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+2026-04-22 17:14:44.311741: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 12 bytes spill stores, 12 bytes spill loads
+
+2026-04-22 17:14:44.348762: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_633', 8 bytes spill stores, 8 bytes spill loads
+
+2026-04-22 17:14:44.694710: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_416', 56 bytes spill stores, 56 bytes spill loads
+
+2026-04-22 17:14:44.816969: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 140 bytes spill stores, 140 bytes spill loads
+
+2026-04-22 17:14:44.856536: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_357', 11116 bytes spill stores, 11308 bytes spill loads
+
+2026-04-22 17:14:45.428631: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_603', 11568 bytes spill stores, 10228 bytes spill loads
+
+2026-04-22 17:14:45.909690: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 284 bytes spill stores, 276 bytes spill loads
+
+2026-04-22 17:14:46.386723: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:46.804016: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 11480 bytes spill stores, 11620 bytes spill loads
+
+2026-04-22 17:14:46.869131: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 72 bytes spill stores, 72 bytes spill loads
+
+2026-04-22 17:14:46.881268: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_742', 224 bytes spill stores, 224 bytes spill loads
+
+2026-04-22 17:14:46.973410: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_740', 40 bytes spill stores, 40 bytes spill loads
+
+2026-04-22 17:14:47.185999: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_732', 952 bytes spill stores, 952 bytes spill loads
+
+2026-04-22 17:14:47.218650: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_687', 380 bytes spill stores, 288 bytes spill loads
+
+2026-04-22 17:14:47.220423: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 11788 bytes spill stores, 12940 bytes spill loads
+
+2026-04-22 17:14:47.338109: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_750', 776 bytes spill stores, 776 bytes spill loads
+
+2026-04-22 17:14:47.346775: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 8808 bytes spill stores, 8932 bytes spill loads
+
+2026-04-22 17:14:47.376765: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_744', 1396 bytes spill stores, 1408 bytes spill loads
+
+2026-04-22 17:14:48.050074: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 1180 bytes spill stores, 1180 bytes spill loads
+
+2026-04-22 17:14:48.340219: I external/local_xla/xla/stream_executor/cuda/subprocess_compilation.cc:346] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_738', 11348 bytes spill stores, 11276 bytes spill loads
+
+[I 2026-04-22 17:14:52,614] Trial 28 pruned. Trial was pruned at epoch 0.

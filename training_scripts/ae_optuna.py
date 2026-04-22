@@ -7,6 +7,7 @@ from optuna.visualization import (
 from optuna.integration import TFKerasPruningCallback
 import optuna
 import argparse
+
 from newest_utils import (
     get_approximant_data,
     get_sxs_data,
@@ -25,10 +26,12 @@ import warnings
 import tensorflow as tf
 import pandas as pd
 import os
+import gc
 
 warnings.simplefilter("ignore", category=UserWarning)
 warnings.simplefilter("ignore", category=Warning)
 os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
+# os.environ['XLA_FLAGS'] = '--xla_gpu_enable_command_parallelism=false'
 tf.get_logger().setLevel("ERROR")
 
 # For gpu support remember to pip install tensorflow[and-cuda]
@@ -39,9 +42,11 @@ parser.add_argument("-v", "--verbose", type=int, default=2)
 parser.add_argument("-l", "--lat", type=int, default=64)
 parser.add_argument("-e", "--epochs", type=int, default=3000)
 parser.add_argument("-b", "--batch", type=int, default=1024)
+parser.add_argument("-n", "--norm", type=int, default=100)
+parser.add_argument("-t", "--trials", type=int, default=20)
 
-norm = 100
 args = parser.parse_args()
+norm = args.norm
 waves_app, params_app, param_keys = get_approximant_data()
 print("Approximant data loaded successfully.")
 print(
@@ -201,11 +206,26 @@ def objective(trial):
     mismatch = mismatch.numpy()
     # Returns a single float
     score = np.mean(mismatch) + np.std(mismatch)
+
+    # 1. Destroy the current TF graph and free GPU VRAM
+    tf.keras.backend.clear_session()
+    # 2. Force Python to clean up any lingering objects
+    gc.collect()
+
     return float(score)
 
 
-study = optuna.create_study(direction="minimize")
-study.optimize(objective, n_trials=2)
+# Create or load a study using a local sqlite file
+study_name = "ae_optimization_study"
+storage_name = f"sqlite:///{study_name}.db"
+
+study = optuna.create_study(
+    study_name=study_name,
+    storage=storage_name,
+    direction="minimize",
+    load_if_exists=True,  # This is the "Resume" button
+)
+study.optimize(objective, n_trials=args.trials)
 
 print("Number of finished trials:", len(study.trials))
 print("Best trial:", study.best_trial.params)
@@ -220,3 +240,52 @@ fig1.write_image("optimization_history.png")
 fig2.write_image("param_importances.png")
 fig3.write_image("slice.png")
 fig4.write_image("contour.png")
+
+best_params = study.best_trial.params
+print(best_params)
+
+best_encoder_ampl, best_decoder_ampl, best_model_ampl = get_ae(
+    Input_shape=2048,
+    latent_dim=best_params["latent_dim"],
+    regulariser=best_params["regulariser"],
+    activ=best_params["activation"],
+    out_activ=best_params["activation"],
+    neurons_unit=best_params["neurons_unit"],
+)
+
+best_encoder_phase, best_decoder_phase, best_model_phase = get_ae(
+    Input_shape=2048,
+    latent_dim=best_params["latent_dim"],
+    regulariser=best_params["regulariser"],
+    activ=best_params["activation"],
+    out_activ=best_params["activation"],
+    neurons_unit=best_params["neurons_unit"],
+)
+
+best_model_ampl.fit(
+    y_train_app_ampl,
+    y_train_app_ampl,
+    validation_data=(y_val_app_ampl, y_val_app_ampl),
+    epochs=args.epochs,
+    batch_size=args.batch,
+    verbose=args.verbose,
+)
+best_model_phase.fit(
+    y_train_app_phase,
+    y_train_app_phase,
+    validation_data=(y_val_app_phase, y_val_app_phase),
+    epochs=args.epochs,
+    batch_size=args.batch,
+    verbose=args.verbose,
+)
+
+
+recon_ampl = best_model_ampl.predict(y_test_app_ampl)
+recon_phase = best_model_phase.predict(y_test_app_phase)
+recon = recon_ampl * np.exp(1j * recon_phase * norm)
+mismatch = 1 - myoverlap(recon, y_test_app_ampl * np.exp(1j * y_test_app_phase * norm))
+
+print(f"Reconstruction mismatch: {mismatch.numpy()}")
+
+plot_mismatch(mismatch, "mismatch_distribution.png")
+plot_initial_data(recon[0], recon_ampl[0], recon_phase[0], "reconstructed_waveform.png")

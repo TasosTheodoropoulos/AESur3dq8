@@ -118,7 +118,7 @@ plot_initial_data(
 # ======================================================#
 # ==================== OPTUNA===========================#
 # ======================================================#
-loss_functions = ["mae"]
+loss_functions = "mae"
 
 
 def objective(trial):
@@ -191,11 +191,11 @@ def objective(trial):
     )
 
     # Reconstruction mismatches
-    recon_ampl = autoencoder_ampl.predict(y_test_app_ampl)
-    recon_phase = autoencoder_phase.predict(y_test_app_phase)
+    recon_ampl = autoencoder_ampl.predict(y_val_app_ampl)
+    recon_phase = autoencoder_phase.predict(y_val_app_phase)
     recon = recon_ampl * np.exp(1j * recon_phase * norm)
     mismatch = 1 - myoverlap(
-        recon, y_test_app_ampl * np.exp(1j * y_test_app_phase * norm)
+        recon, y_val_app_ampl * np.exp(1j * y_val_app_phase * norm)
     )
 
     print(f"Reconstruction mismatch: {mismatch.numpy()}")

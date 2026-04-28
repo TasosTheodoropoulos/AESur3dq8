@@ -1,6 +1,6 @@
 [project]
 name = "aesur3dq8"
-version = "0.1.0"
+version = "0.2.0"
 description = "Fast neural network surrogate for gravitational waveforms from binary black hole mergers"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -11,6 +11,9 @@ authors = [
 keywords = ["gravitational-waves", "neural-network", "surrogate-model", "black-holes"]
 dependencies = [
     "numpy>=1.24.0",
+    "optuna>=4.8.0",
+    "optuna-integration[tfkeras]>=4.8.0",
+    "plotly>=6.7.0",
     "torch>=2.0.0",
 ]
 

@@ -1,5 +1,4 @@
-import pycbc
-from pycbc import conversions, filter
+from pycbc import conversions
 import h5py
 import numpy as np
 from joblib import Parallel, delayed
@@ -8,10 +7,29 @@ from sklearn.model_selection import train_test_split
 import matplotlib.pyplot as plt
 from mpl_toolkits.axes_grid1.inset_locator import inset_axes, mark_inset
 
-approximant_path  = '/almacen/tasos/datasets/NRHybSur3dq8_dataset.hdf'
-old_approximant_path = '/lhome/ext/uv098/uv0985/scratch/osvaldogramaxo/ninasos_dss/nonhyb_noprec_dataset_q8.hdf'
-SXS_path = '/almacen/tasos/datasets/sxs_waveforms.h5'
+import os
 from newest_models import myoverlap
+
+# Dataset locations. Override with environment variables to run elsewhere.
+# --- Paper (8192-sample) datasets, used by ae_train / full_model_train / fine_tuning ---
+# NRHybSur3dq8 (125k waveforms, dt=0.5M, 8192 samples) and SXS (2,2) at 8192 samples.
+LEGACY_HM_DATASET = os.environ.get(
+    "AESUR_NRHYBSUR_PATH",
+    "/lustre/ific.uv.es/ml/uv098/osvaldogramaxo/DANSur_22/data/NRHybSur3dq8_hm_dataset.hdf",
+)
+SXS_HM_PATH = os.environ.get(
+    "AESUR_SXS_PATH",
+    "/lustre/ific.uv.es/ml/uv098/osvaldogramaxo/sxs/sxs_waves_allmodes_8192.h5",
+)
+# --- Legacy 2048-sample datasets, used only by the optuna scripts ---
+approximant_path = os.environ.get(
+    "AESUR_NRHYBSUR_2048_PATH", '/almacen/tasos/datasets/NRHybSur3dq8_dataset.hdf'
+)
+SXS_path = os.environ.get("AESUR_SXS_2048_PATH", '/almacen/tasos/datasets/sxs_waveforms.h5')
+
+# Mode index mapping: index in the HDF5 Waveforms array -> (l, m) tuple
+MODE_MAP = {0: (2, 2), 1: (3, 3), 2: (2, 1), 3: (4, 4)}
+MODE_MAP_INV = {v: k for k, v in MODE_MAP.items()}
 # %%
 def get_approximant_data():
     """
@@ -92,7 +110,7 @@ def get_sxs_data():
         #ds = np.array([wavs, params])
         filt =  (abs(params_sxs[:,-2]) < 1e-2)*\
             (abs(params_sxs[:,1]) <= .8)*\
-            (abs(params_sxs[:,1]) <= .8)*\
+            (abs(params_sxs[:,2]) <= .8)*\
             (abs(waves_sxs[:,:]).sum(axis=-1)<1000)*\
             (abs(params_sxs[:,-1]) < 1e-2)*\
             (abs(waves_sxs[:,-1])<.5)
@@ -144,16 +162,20 @@ def plot_initial_data(phase_data, amplitude_data, real_part_data,path='first_wav
     plt.close()
 
 
-def plot_waveform(real_wave ,generated_wave, ax=None):
+def plot_waveform(real_wave ,generated_wave, ax=None,title=False):
         ax = ax or plt.gca()
+        wave_shape = real_wave.shape
+        if len(wave_shape)==2:
+            real_wave = real_wave[0]
+            generated_wave = generated_wave[0]
         mismatch = 1 - myoverlap(real_wave, generated_wave)
-        xx = np.linspace(0, 2, 2048)
+        xx = np.linspace(0, 2, wave_shape[-1])
         ax.plot(xx,real_wave,color='blue',label='Real')
         ax.plot(xx,generated_wave,color='black',label='Generated',
                 linestyle='--')
         ax.legend(loc='lower left')
-
-        plt.title('Waveform with a mismatch of {}'.format(np.round(mismatch,6)))
+        if title is not False:
+            plt.title('Waveform with a mismatch of {}'.format(np.round(mismatch,6)))
 
         plt.ylabel('Strain')
 
@@ -161,9 +183,12 @@ def plot_waveform(real_wave ,generated_wave, ax=None):
         #axins = zoomed_inset_axes(ax, 0.7, loc=2,)
         axins = inset_axes(ax, width=5, height=1, loc=2)
         #axins.axis([2200, 2300, -0.5, 0.5])
-
-        zoomed = real_wave[:2048]
-        zoomed_gen = generated_wave[:2048]
+        if len(wave_shape)==2:
+            zoomed = real_wave[0, :wave_shape[-1]]
+            zoomed_gen = generated_wave[0, :wave_shape[-1]]
+        else:
+            zoomed = real_wave[:wave_shape[-1]]
+            zoomed_gen = generated_wave[:wave_shape[-1]]
         axins.plot(xx,zoomed,color='blue')
         axins.plot(xx,zoomed_gen,color='black',
                 linestyle='--')
@@ -179,14 +204,41 @@ def plot_waveform(real_wave ,generated_wave, ax=None):
         mark_inset(ax, axins, loc1=1, loc2=3, fc="none", ec="0.5")
         plt.draw()
         return ax
+def save_history(history, path):
+    """Save a Keras History to CSV with columns epoch, loss, val_loss, learning_rate."""
+    import pandas as pd
+    df = pd.DataFrame(history.history)
+    if "lr" in df.columns and "learning_rate" not in df.columns:
+        df = df.rename(columns={"lr": "learning_rate"})
+    df.insert(0, "epoch", range(1, len(df) + 1))
+    df.to_csv(path, index=False)
+
+
 def plot_loss(history, path='loss.png'):
-    plt.plot(history.history['loss'], label='Training Loss')
-    plt.plot(history.history['val_loss'], label='Validation Loss')
+    fig, ax1 = plt.subplots(figsize=(10, 6))
+    
+    # Plot losses on left y-axis (log scale)
+    epochs = range(1, len(history.history['loss']) + 1)
+    ax1.semilogy(epochs, history.history['loss'], 'b-', label='Training Loss', alpha=0.8)
+    ax1.semilogy(epochs, history.history['val_loss'], 'orange', label='Validation Loss', alpha=0.8)
+    ax1.set_xlabel('Epochs')
+    ax1.set_ylabel('Loss (log scale)', color='black')
+    ax1.tick_params(axis='y', labelcolor='black')
+    ax1.legend(loc='upper left')
+    ax1.grid(True, alpha=0.3)
+    
+    # Plot learning rate on right y-axis if available
+    if 'lr' in history.history or 'learning_rate' in history.history:
+        lr_key = 'lr' if 'lr' in history.history else 'learning_rate'
+        ax2 = ax1.twinx()
+        ax2.semilogy(epochs, history.history[lr_key], 'g--', label='Learning Rate', alpha=0.6)
+        ax2.set_ylabel('Learning Rate (log scale)', color='green')
+        ax2.tick_params(axis='y', labelcolor='green')
+        ax2.legend(loc='upper right')
+    
     plt.title('Training and Validation Loss')
-    plt.xlabel('Epochs')
-    plt.ylabel('Loss')
-    plt.legend()
-    plt.savefig(path)
+    plt.tight_layout()
+    plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
 
 def plot_mismatch(mismatch, path='mismatch.png'):
@@ -198,4 +250,95 @@ def plot_mismatch(mismatch, path='mismatch.png'):
     plt.xscale('log')
     plt.savefig(path)
     plt.close()
-    
+
+
+# =====================================================================
+# Higher Modes (HM) data loading utilities
+# =====================================================================
+
+
+def get_hm_approximant_data(approximant="NRHybSur3dq8", mode=(2, 2), N=None):
+    """
+    Load waveforms and parameters for a single (l, m) mode from
+    the multi-mode HDF5 dataset.
+
+    Dataset structure:
+        Waveforms : shape (N_total, n_modes, waveform_length), complex128
+        Parameters: shape (N_total, 3) — [q, chi_1, chi_2]
+
+    Returns:
+        waves_mode : complex ndarray of shape (N, waveform_length)
+        params     : float ndarray of shape   (N, 3)
+    """
+    filepath = LEGACY_HM_DATASET
+    mode_idx = MODE_MAP_INV[tuple(mode)]
+
+    with h5py.File(filepath, "r") as f:
+        sl = slice(0, N) if N is not None else slice(None)
+        waves_mode = f["Waveforms"][sl, mode_idx, :]
+        params = f["Parameters"][sl]
+
+    return waves_mode, params
+
+
+def get_sxs_hm_data(mode=(2, 2), target_length=8192):
+    """
+    Load SXS NR waveforms for a specific (l, m) mode from the
+    multi-mode SXS HDF5 file, resampled to target_length.
+
+    Returns:
+        waves_filtered : complex ndarray (N_good, target_length)
+        params_filtered: float ndarray   (N_good, 3) — [1/q, chi_1z, chi_2z]
+        names_filtered : string ndarray  (N_good,)
+    """
+    from scipy.signal import resample
+
+    mode_str = str(mode).replace(" ", "")
+    native_length = 8192  # Original length of SXS waveforms
+
+    with h5py.File(SXS_HM_PATH, "r") as f:
+        names = list(f.keys())
+        waves = []
+        params_list = []
+        valid_names = []
+
+        for name in names:
+            grp = f[name]
+            if "waveform" not in grp:
+                continue
+            if mode_str not in grp["waveform"]:
+                continue
+            wf = grp["waveform"][mode_str][:]
+            if len(wf) != native_length:
+                continue
+
+            try:
+                mg = grp["metadata"]
+                q = float(mg["mass_ratio"][()])
+                s1 = mg["dimensionless_spin1"][:]
+                s2 = mg["dimensionless_spin2"][:]
+                ecc = float(mg["eccentricity"][()])
+            except Exception:
+                continue
+
+            if q < 1.0:
+                q = 1.0 / q
+            s1z = float(s1[2]) if len(s1) >= 3 else float(s1[()])
+            s2z = float(s2[2]) if len(s2) >= 3 else float(s2[()])
+
+            if q > 8 or abs(s1z) > 0.8 or abs(s2z) > 0.8:
+                continue
+            if abs(ecc) >= 1e-2:
+                continue
+            if np.sum(np.abs(wf)) > 2000 or abs(wf[-1]) > 0.5:
+                continue
+
+            if target_length != native_length:
+                wf = resample(wf, target_length)
+
+            waves.append(wf)
+            params_list.append([1.0 / q, s1z, s2z])
+            valid_names.append(name)
+        print(f"Loaded {len(waves)} waveforms for mode {mode} from SXS dataset.")
+
+    return np.array(waves), np.array(params_list), np.array(valid_names)

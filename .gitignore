@@ -51,6 +51,8 @@ waveform.png
 *.pt
 *.pth
 *.onnx
+!onnx/*.onnx
+!onnx/*.onnx.data
 *.csv
 *.log
 *.png
@@ -62,6 +64,8 @@ outputs/
 logs/
 checkpoints/
 models/
+!aesur3dq8/models/
+!aesur3dq8/models/*.pth
 
 # OS
 .DS_Store

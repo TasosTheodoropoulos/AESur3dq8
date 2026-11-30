@@ -63,7 +63,7 @@ def main():
             
             fig, axes = plt.subplots(3, 1, figsize=(12, 8))
             
-            t = np.linspace(0, 2, 2048)  # Time in M_sun
+            t = model.times  # in units of M, t = 0 at amplitude peak
             
             axes[0].plot(t, amplitude)
             axes[0].set_ylabel("Amplitude")
@@ -72,9 +72,9 @@ def main():
             axes[1].plot(t, phase)
             axes[1].set_ylabel("Phase (rad)")
             
-            axes[2].plot(t, waveform.real, label="Real")
-            axes[2].plot(t, waveform.imag, label="Imag", alpha=0.7)
-            axes[2].set_xlabel("Time (M☉)")
+            axes[2].plot(t, waveform.real, label=r"$h_+$ = Re")
+            axes[2].plot(t, -waveform.imag, label=r"$h_\times$ = -Im", alpha=0.7)
+            axes[2].set_xlabel("Time (M)")
             axes[2].set_ylabel("Strain")
             axes[2].legend()
             

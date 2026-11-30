@@ -1,3 +1,4 @@
+
 import tensorflow as tf
 from tensorflow.keras import backend as K
 import numpy as np
@@ -8,6 +9,7 @@ from tensorflow.keras.layers import Dense, Input
 from tensorflow.keras.optimizers import Adam
 from tensorflow.keras import regularizers
 from tensorflow.keras.layers import Input, Dense, Concatenate
+
 
 
 def myoverlap(h1, h2, dt=2 * 4.925794970773135e-06, df=None):
@@ -24,22 +26,22 @@ def myoverlap(h1, h2, dt=2 * 4.925794970773135e-06, df=None):
     # sig1 = torch.sqrt((h1_f.conj()*h1_f).sum(axis=-1).real*sig_norm)
     # sig1 = torch.sqrt((tf.math.reduce_sum(tf.math.conj(h1_f)*h1_f,axis=-1)).real*sig_norm)
     sig1 = K.sqrt(
-        tf.cast((tf.math.reduce_sum(tf.math.conj(h1_f) * h1_f, axis=-1)), tf.float32)
+        tf.math.real(tf.math.reduce_sum(tf.math.conj(h1_f) * h1_f, axis=-1))
         * sig_norm
     )
     sig2 = K.sqrt(
-        tf.cast((tf.math.reduce_sum(tf.math.conj(h2_f) * h2_f, axis=-1)), tf.float32)
+        tf.math.real(tf.math.reduce_sum(tf.math.conj(h2_f) * h2_f, axis=-1))
         * sig_norm
     )
     # sig1 = K.sqrt(tf.cast((tf.math.reduce_sum(tf.math.conj(h1_f)*h1_f,axis=-1)),tf.complex64)*sig_norm)
     # sig2 = K.sqrt(tf.cast((tf.math.reduce_sum(tf.math.conj(h2_f)*h2_f,axis=-1)),tf.complex64)*sig_norm)
     # sig2 = torch.sqrt((h2_f.conj()*h2_f).sum(axis=-1).real*sig_norm)
     norm = 1 / sig1 / sig2
-    inner = tf.cast(
-        tf.math.reduce_sum((tf.math.conj(h1_f) * h2_f), axis=-1), tf.float32
+    inner = tf.math.real(
+        tf.math.reduce_sum((tf.math.conj(h1_f) * h2_f), axis=-1)
     )
     # print((tf.math.conj(h1_f)*h2_f).shape)
-    overl = tf.cast((4 * df * inner * norm), tf.float32)
+    overl = 4 * df * inner * norm
     # print(K.mean(overl))
 
     return overl  # K.mean(overl)
@@ -49,8 +51,8 @@ def myoverlap(h1, h2, dt=2 * 4.925794970773135e-06, df=None):
 def loss_function(true_waveforms, predicted_waveforms):
     real_true = true_waveforms[:, 0]
     imag_true = true_waveforms[:, 1]
-    real_pred = predicted_waveforms[:, 0]
-    imag_pred = predicted_waveforms[:, 1]
+    real_pred = predicted_waveforms[:,0]
+    imag_pred = predicted_waveforms[:,1]
 
     real_mae = tf.keras.metrics.MeanAbsoluteError()(real_true, real_pred)
     imag_mae = tf.keras.metrics.MeanAbsoluteError()(imag_true, imag_pred)
@@ -75,23 +77,16 @@ def loss_function(true_waveforms, predicted_waveforms):
     return loss
 
 
-def get_ae(
-    Input_shape,
-    latent_dim,
-    regulariser=1e-4,
-    neurons_unit=128,
-    activ="leaky_relu",
-    out_activ="linear",
-):
+def get_ae(Input_shape, latent_dim, regulariser, neurons_unit=128, activ="leaky_relu", out_activ="linear"):
     inputs = tf.keras.Input(shape=(Input_shape,), name="input_waveform")
     x = tf.keras.layers.Dense(
-        8 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        8*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(inputs)
     x = tf.keras.layers.Dense(
-        4 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        4*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(x)
     x = tf.keras.layers.Dense(
-        2 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        2*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(x)
     x = tf.keras.layers.Dense(
         neurons_unit, activation=activ, kernel_initializer="he_uniform"
@@ -115,13 +110,13 @@ def get_ae(
         neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(latent)
     x = tf.keras.layers.Dense(
-        2 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        2*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(x)
     x = tf.keras.layers.Dense(
-        4 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        4*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(x)
     x = tf.keras.layers.Dense(
-        8 * neurons_unit, activation=activ, kernel_initializer="he_uniform"
+        8*neurons_unit, activation=activ, kernel_initializer="he_uniform"
     )(x)
     x = tf.keras.layers.Dense(
         Input_shape, activation=out_activ, kernel_initializer="he_uniform"
@@ -145,16 +140,29 @@ def get_full(
     out_activ="linear",
 ):
     inp = tf.keras.Input((labels,))
-    x = tf.keras.layers.Dense(neurons_units)(inp)
+    x = tf.keras.layers.Dense(neurons_units, activation=activ)(inp)
     x = tf.keras.layers.Dense(4 * neurons_units, activation=activ)(x)
     x = tf.keras.layers.Dense(4 * neurons_units, activation=activ)(x)
-    x = tf.keras.layers.Dense(neurons_units, activation=activ)(x)
     if encoder:
         try:
-            opt = encoder.get_layer("latent_amplitude")(x)
-        except:
-            opt = encoder.get_layer("latent_space")(x)
+            try:
+                latent_layer = encoder.get_layer("latent_amplitude")
+            except ValueError:
+                latent_layer = encoder.get_layer("latent_space")
+            
+            # Dynamically determine the expected input dimension of the latent layer
+            try:
+                enc_neurons_unit = latent_layer.input.shape[-1]
+            except Exception:
+                enc_neurons_unit = latent_layer.weights[0].shape[0]
+            
+            x = tf.keras.layers.Dense(enc_neurons_unit, activation=activ)(x)
+            opt = latent_layer(x)
+        except Exception:
+            x = tf.keras.layers.Dense(neurons_units, activation=activ)(x)
+            opt = tf.keras.layers.Dense(latent_size, activation=out_activ, name="latent_fallback")(x)
     else:
+        x = tf.keras.layers.Dense(neurons_units, activation=activ)(x)
         opt = tf.keras.layers.Dense(latent_size, activation=out_activ, name="latent")(x)
 
     decoder.trainable = trainable
@@ -171,9 +179,10 @@ def get_full(
 ####################################################################
 
 
+
 # Define custom loss function that takes:
 
-# @tf.keras.saving.register_keras_serializable()
+#@tf.keras.saving.register_keras_serializable()
 
 
 @tf.keras.utils.register_keras_serializable()
@@ -190,10 +199,10 @@ def loss_f(yTrue, yPred):
     mae2 = K.mean(K.abs(x2True - x2Pred))
     # Xreiazetai kapou *100?
     wave = tf.cast(x1True, tf.complex64) * np.exp(1) ** (
-        1j * 433 * (tf.cast(x2True, tf.complex64))
+        1j *433* (tf.cast(x2True, tf.complex64))
     )
     wavepred = tf.cast(x1Pred, tf.complex64) * tf.math.exp(
-        1j * 433 * (tf.cast(x2Pred, tf.complex64))
+        1j *433* (tf.cast(x2Pred, tf.complex64))
     )
 
     mae3 = K.mean(K.abs(tf.cast(wave, tf.float32) - tf.cast(wavepred, tf.float32)))
@@ -206,36 +215,32 @@ def loss_f(yTrue, yPred):
     # match_01 = (myoverlap(tf.math.real(wave),tf.math.real(wavepred))+myoverlap(tf.math.imag(wave),tf.math.imag(wavepred)))/2
     # match_01 = tf.keras.losses.CosineSimilarity()(wave,wavepred)
     mae3 = 1 - tf.cast(match_01, tf.float32)
-
-    mae4 = 1 - tf.cast(tf.math.imag(match_01), tf.float32)
-    mae3 = tf.math.abs(mae3 + 1e-15)
-    mae4 = tf.math.abs(mae4 + 1e-15)
+    
+    mae4 = 1- tf.cast(tf.math.imag(match_01), tf.float32)
+    mae3 = tf.math.abs(mae3+1e-15)
+    mae4 = tf.math.abs(mae4+1e-15)
     # Cummulative sum over every wave on the batch
-    test = tf.cumsum(tf.cast(wave, tf.float32), axis=1)
+    test = tf.cumsum(tf.cast(wave,tf.float32), axis = 1)
     # Print shape of test
     # tf.print(test)
 
-    # test_fact = K.max(test)
-    # print(test_fact)
-    # mae4 = tf.math.abs(mae4+1e-15)
+    #test_fact = K.max(test)
+    #print(test_fact)
+    #mae4 = tf.math.abs(mae4+1e-15)
     # Cummulative sum over every wave on the batch
-    # test = tf.cumsum(tf.cast(wave,tf.float32), axis = 1)
+    #test = tf.cumsum(tf.cast(wave,tf.float32), axis = 1)
     # Print shape of test
     # tf.print(test)
 
     test_fact = K.max(test)
     # print(test_fact)
 
-    loss = (mae1 + mae2) + (K.log(mae3) + K.log(mae4)) * 0.5 / K.log(
-        10.0
-    )  # 1*(mae1+100*mae2)+K.log(mae3)
-    # loss =
-    # loss = (mae1 + 100 * mae2) + K.log(mae3)/K.log(10.)# + K.log(mae4))*0.5/K.log(10.)
-    # loss =  test_fact*(mae1+100*mae2)+K.log(mae3)
-    # loss = mae1 + 100*mae2 +mae3
-    return K.log(mae4) * 0.5 / K.log(10.0)
-
-
+    loss = (mae1 + mae2)+(K.log(mae3) + K.log(mae4))*0.5/K.log(10.)  # 1*(mae1+100*mae2)+K.log(mae3)
+    #loss = 
+    #loss = (mae1 + 100 * mae2) + K.log(mae3)/K.log(10.)# + K.log(mae4))*0.5/K.log(10.)  
+    #loss =  test_fact*(mae1+100*mae2)+K.log(mae3)
+    #loss = mae1 + 100*mae2 +mae3
+    return K.log(mae4)*0.5/K.log(10.)
 def get_aes2(
     Input_shape=2048,
     # lab = 2,
@@ -251,10 +256,10 @@ def get_aes2(
         inp
     )
     x = Dense(1024, activation="leaky_relu", kernel_initializer="he_uniform")(x)
-    x = Dense(1024, activation="leaky_relu", kernel_initializer="he_uniform")(x)
+    x = Dense(1024, activation = 'leaky_relu', kernel_initializer = 'he_uniform')(x)
 
     x = Dense(512, activation="leaky_relu", kernel_initializer="he_uniform")(x)
-    x = Dense(512, activation="leaky_relu", kernel_initializer="he_uniform")(x)
+    x = Dense(512, activation = 'leaky_relu', kernel_initializer = 'he_uniform')(x)
     x = Dense(256, activation="leaky_relu", kernel_initializer="he_uniform")(x)
     x = Dense(256)(x)
 
@@ -263,9 +268,9 @@ def get_aes2(
         input_lab
     )
     y = Dense(1024, activation="leaky_relu", kernel_initializer="he_uniform")(y)
-    y = Dense(1024, activation="leaky_relu", kernel_initializer="he_uniform")(y)
+    y = Dense(1024, activation = 'leaky_relu', kernel_initializer = 'he_uniform')(y)
 
-    y = Dense(512, activation="leaky_relu", kernel_initializer="he_uniform")(y)
+    y = Dense(512, activation = 'leaky_relu', kernel_initializer = 'he_uniform')(y)
     y = Dense(512, activation="leaky_relu", kernel_initializer="he_uniform")(y)
     y = Dense(256, activation="leaky_relu", kernel_initializer="he_uniform")(y)
     y = Dense(256)(y)
@@ -314,7 +319,9 @@ def get_aes2(
     autoencoder_xl = Model(inputs=[inp, input_lab], outputs=singleOut)  # [opt,opt2])
 
     autoencoder_xl.compile(
-        optimizer=tf.keras.optimizers.Adam(global_clipnorm=0.1, learning_rate=0.0001),
+        optimizer=tf.keras.optimizers.Adam(
+            global_clipnorm=0.1,
+              learning_rate=0.0001),
         loss=loss_01,
     )
     return encoder_xl, encoder_xl_2, decoder_xl, decoder_xl_2, autoencoder_xl

@@ -60,7 +60,7 @@ def main():
     print(f"\nWaveform properties:")
     print(f"  Shape: {waveform.shape}")
     print(f"  Max |h|: {np.max(np.abs(waveform)):.6f}")
-    print(f"  Duration: 2 M☉ (2048 samples)")
+    print(f"  Duration: {len(waveform) * model.dt:g} M ({len(waveform)} samples, dt = {model.dt} M)")
     
     # Save if requested
     if args.output:
@@ -74,7 +74,7 @@ def main():
             
             fig, axes = plt.subplots(3, 1, figsize=(12, 8), sharex=True)
             
-            t = np.linspace(0, 2, 2048)
+            t = model.times  # in units of M, t = 0 at amplitude peak
             
             axes[0].plot(t, amplitude, 'b-', lw=1)
             axes[0].set_ylabel("Amplitude")
@@ -86,8 +86,8 @@ def main():
             axes[1].grid(True, alpha=0.3)
             
             axes[2].plot(t, waveform.real, 'b-', lw=1, label="h₊", alpha=0.8)
-            axes[2].plot(t, waveform.imag, 'r-', lw=1, label="h×", alpha=0.8)
-            axes[2].set_xlabel("Time (M☉)")
+            axes[2].plot(t, -waveform.imag, 'r-', lw=1, label="h× = -Im(h)", alpha=0.8)
+            axes[2].set_xlabel("Time (M)")
             axes[2].set_ylabel("Strain h")
             axes[2].legend(loc='upper left')
             axes[2].grid(True, alpha=0.3)

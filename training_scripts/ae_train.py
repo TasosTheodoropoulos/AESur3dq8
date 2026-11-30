@@ -1,192 +1,134 @@
-from newest_utils import (
-    get_approximant_data,
-    get_sxs_data,
-    split_data,
-    get_phase,
-    plot_initial_data,
-    plot_waveform,
-    plot_loss,
-    plot_mismatch,
+"""
+Train amplitude + phase autoencoders on higher-mode waveform data.
+Usage:
+    python ae_train.py --mode "(2,2)" --epochs 3000
+    python ae_train.py --mode "(2,2)" --epochs 2 -n 1000   # quick test
+"""
+import argparse
+import os
 
-)
-from newest_models import myoverlap, loss_function, get_ae, get_full
+os.environ["TF_XLA_FLAGS"] = "--tf_xla_auto_jit=0"
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "2"
 
-
-import matplotlib.pyplot as plt
 import numpy as np
 import warnings
 import tensorflow as tf
-import pandas as pd
-import os
+from newest_models import get_ae, myoverlap
+from newest_utils import (
+    get_hm_approximant_data,
+    get_phase,
+    split_data,
+    plot_loss,
+    save_history,
+    plot_mismatch,
+)
 
-warnings.simplefilter("ignore", category=UserWarning)
-warnings.simplefilter("ignore", category=Warning)
-os.environ["TF_CPP_MIN_LOG_LEVEL"] = "2"
+warnings.simplefilter("ignore")
 tf.get_logger().setLevel("ERROR")
 
-import argparse
-# For gpu support remember to pip install tensorflow[and-cuda]
-
-# Making the parser
-parser = argparse.ArgumentParser(description="Process some integers.")
-parser.add_argument("-v", "--verbose", type=int, default=2)
-parser.add_argument("-l", "--lat", type=int, default=64)
-parser.add_argument("-e", "--epochs", type=int, default=3000)
-parser.add_argument("-b", "--batch", type=int, default=1024)
+# ── CLI ───────────────────────────────────────────────────────────────
+parser = argparse.ArgumentParser()
+parser.add_argument("-v", "--verbose",    type=int,   default=2)
+parser.add_argument("-e", "--epochs",     type=int,   default=3000)
+parser.add_argument("-n", "--nsamples",   type=int,   default=None)
+parser.add_argument("-b", "--batch",      type=int,   default=256)
+parser.add_argument("-l", "--lat",        type=int,   default=64)
+parser.add_argument("--approximant",      type=str,   default="NRHybSur3dq8")
+parser.add_argument("--mode",            type=str,   default="(2,2)")
+parser.add_argument("--outdir",          type=str,   default=None)
+parser.add_argument("--lr",              type=float, default=1e-4)
+parser.add_argument("--patience",        type=int,   default=300)
+parser.add_argument("--neurons-unit",    type=int,   default=64)
+parser.add_argument("--regulariser",     type=float, default=1e-5)
+args = parser.parse_args()
 
 norm = 100
-args = parser.parse_args()
-waves_app, params_app, param_keys = get_approximant_data()
-print("Approximant data loaded successfully.")
-print(
-    f"Waves shape: {waves_app.shape}, Params shape: {params_app.shape}, Param keys: {param_keys}"
+mode_tuple = tuple(int(x) for x in args.mode.strip("()").split(","))
+mode_str   = f"{mode_tuple[0]}{mode_tuple[1]}"
+outdir     = args.outdir or f"ae_hm_{mode_str}"
+os.makedirs(outdir, exist_ok=True)
+
+print(f"=== Training AEs for mode {mode_tuple} ===")
+print(f"  latent={args.lat}, neurons={args.neurons_unit}, reg={args.regulariser}, batch={args.batch}")
+
+# ── Data ──────────────────────────────────────────────────────────────
+waves, params = get_hm_approximant_data(
+    approximant=args.approximant, mode=mode_tuple, N=args.nsamples
 )
+waves  = np.array(waves)
+params = np.array(params)
+params[:, 0] = 1.0 / params[:, 0]   # q → 1/q
+print(f"Dataset: waves {waves.shape}, params {params.shape}")
 
-waves_sxs, params_sxs, names_sxs = get_sxs_data()
-print("SXS data loaded successfully.")
-print(
-    f"Waves shape: {len(waves_sxs)}, Params shape: {len(params_sxs)}, Names: {names_sxs[:5]}"
-)  # Display first 5 names
+phase = get_phase(waves)
+ampl  = np.abs(waves)
+wf_len = waves.shape[1]
 
-# Problem with the params
-# Changing them properly here
+(_, _, _, y_train_phase, y_val_phase, y_test_phase) = split_data(params, phase)
+(_, _, _, y_train_ampl,  y_val_ampl,  y_test_ampl)  = split_data(params, ampl)
+print(f"Train={len(y_train_ampl)}, Val={len(y_val_ampl)}, Test={len(y_test_ampl)}")
 
-params_app = np.delete(params_app, 1, axis=1)
-params_sxs = params_sxs[:, :3]
-
-params_app[:, 0] = 1 / params_app[:, 0]
-params_sxs[:, 0] = 1 / params_sxs[:, 0]
-(
-    X_train_app_phase,
-    X_val_app_phase,
-    X_test_app_phase,
-    y_train_app_phase,
-    y_val_app_phase,
-    y_test_app_phase,
-) = split_data(params_app, get_phase(waves_app))
-(
-    X_train_sxs_phase,
-    X_val_sxs_phase,
-    X_test_sxs_phase,
-    y_train_sxs_phase,
-    y_val_sxs_phase,
-    y_test_sxs_phase,
-) = split_data(params_sxs, get_phase(waves_sxs))
-(
-    X_train_app_ampl,
-    X_val_app_ampl,
-    X_test_app_ampl,
-    y_train_app_ampl,
-    y_val_app_ampl,
-    y_test_app_ampl,
-) = split_data(params_app, abs(waves_app))
-(
-    X_train_sxs_ampl,
-    X_val_sxs_ampl,
-    X_test_sxs_ampl,
-    y_train_sxs_ampl,
-    y_val_sxs_ampl,
-    y_test_sxs_ampl,
-) = split_data(params_sxs, abs(waves_sxs))
-
-print(params_app[0], params_sxs[0])
-print(len(X_test_sxs_ampl), len(X_test_app_ampl))
-# Make a three subplot figure containing the phase, amplitude, and real part of the first wave in the approximant data
-plot_initial_data(
-    y_train_app_phase[0],
-    y_train_app_ampl[0],
-    y_train_app_ampl[0] * np.exp(1j * y_train_app_phase[0] * norm),
-    path="first_wave_01.png",
+# ── Build AEs ─────────────────────────────────────────────────────────
+encoder_ampl,  decoder_ampl,  autoencoder_ampl  = get_ae(
+    Input_shape=wf_len, latent_dim=args.lat, regulariser=args.regulariser,
+    neurons_unit=args.neurons_unit, activ="leaky_relu", out_activ="linear",
 )
-
-encoder_ampl, decoder_ampl, autoencoder_ampl = get_ae(
-    Input_shape=2048, latent_dim=args.lat, regulariser=0.001
-)
-print(encoder_ampl.summary())
-
 encoder_phase, decoder_phase, autoencoder_phase = get_ae(
-    Input_shape=2048, latent_dim=args.lat, regulariser=0.001
-)
-print(encoder_phase.summary())
-loss_function = "mae"  # loss_function
-
-l_rate = 0.0001
-autoencoder_ampl.compile(
-    optimizer=tf.keras.optimizers.Adam(learning_rate=l_rate),
-    loss=loss_function,
-    metrics=["mae"],
-)
-autoencoder_phase.compile(
-    optimizer=tf.keras.optimizers.Adam(learning_rate=l_rate),
-    loss=loss_function,
-    metrics=["mae"],
+    Input_shape=wf_len, latent_dim=args.lat, regulariser=args.regulariser,
+    neurons_unit=args.neurons_unit, activ="leaky_relu", out_activ="linear",
 )
 
-# Callbacks
-reduce_lr = tf.keras.callbacks.ReduceLROnPlateau(
-    monitor="val_loss",
-    factor=0.1,
-    patience=125,  # int(N_epochs/5),
-    min_lr=0.000001,
-    min_delta=0.00001,
+for ae in (autoencoder_ampl, autoencoder_phase):
+    ae.compile(optimizer=tf.keras.optimizers.Adam(args.lr), loss="mae", jit_compile=False)
+
+print(f"AE params: {autoencoder_ampl.count_params():,}")
+
+# ── Callbacks helper ──────────────────────────────────────────────────
+def make_callbacks(patience):
+    return [
+        tf.keras.callbacks.ReduceLROnPlateau(monitor="val_loss", factor=0.1, patience=150, min_lr=1e-7),
+        tf.keras.callbacks.EarlyStopping(monitor="val_loss", patience=patience, restore_best_weights=True),
+    ]
+
+# ── Train ─────────────────────────────────────────────────────────────
+print(f"\n=== Training amplitude AE ({args.epochs} epochs) ===")
+hist_ampl = autoencoder_ampl.fit(
+    y_train_ampl, y_train_ampl,
+    validation_data=(y_val_ampl, y_val_ampl),
+    epochs=args.epochs, batch_size=args.batch,
+    verbose=args.verbose, callbacks=make_callbacks(args.patience),
 )
+plot_loss(hist_ampl, os.path.join(outdir, f"amplitude_ae_loss_{mode_str}.png"))
+save_history(hist_ampl, os.path.join(outdir, f"ae_ampl_history_{mode_str}.csv"))
 
-# First training of the autoencoder for the amplitude with Approximant data
-history_autoencoder_ampl = autoencoder_ampl.fit(
-    y_train_app_ampl,
-    y_train_app_ampl,
-    validation_data=(y_val_app_ampl, y_val_app_ampl),
-    epochs=args.epochs,
-    batch_size=args.batch,
-    verbose=args.verbose,
-    callbacks=[reduce_lr],
+print(f"\n=== Training phase AE ({args.epochs} epochs) ===")
+hist_phase = autoencoder_phase.fit(
+    y_train_phase, y_train_phase,
+    validation_data=(y_val_phase, y_val_phase),
+    epochs=args.epochs, batch_size=args.batch,
+    verbose=args.verbose, callbacks=make_callbacks(args.patience),
 )
+plot_loss(hist_phase, os.path.join(outdir, f"phase_ae_loss_{mode_str}.png"))
+save_history(hist_phase, os.path.join(outdir, f"ae_phase_history_{mode_str}.csv"))
 
-plot_loss(history_autoencoder_ampl, "amplitude_autoencoder_loss.png")
+# ── Save ──────────────────────────────────────────────────────────────
+for name, model in [
+    (f"autoencoder_ampl_{mode_str}",  autoencoder_ampl),
+    (f"encoder_ampl_{mode_str}",      encoder_ampl),
+    (f"decoder_ampl_{mode_str}",      decoder_ampl),
+    (f"autoencoder_phase_{mode_str}", autoencoder_phase),
+    (f"encoder_phase_{mode_str}",     encoder_phase),
+    (f"decoder_phase_{mode_str}",     decoder_phase),
+]:
+    model.save(os.path.join(outdir, f"{name}.keras"))
+print(f"Models saved to {outdir}/")
 
-# First training of the autoencoder for the phase with Approximant data
-history_autoencoder_phase = autoencoder_phase.fit(
-    y_train_app_phase,
-    y_train_app_phase,
-    validation_data=(y_val_app_phase, y_val_app_phase),
-    epochs=args.epochs,
-    batch_size=args.batch,
-    verbose=args.verbose,
-    callbacks=[reduce_lr],
-)
+# ── Mismatch ──────────────────────────────────────────────────────────
+print(f"\n=== Mismatch on test set ({len(y_test_ampl)} samples) ===")
+recon = autoencoder_ampl.predict(y_test_ampl) * np.exp(1j * autoencoder_phase.predict(y_test_phase) * norm)
+orig  = y_test_ampl * np.exp(1j * y_test_phase * norm)
+mm    = np.array(1 - myoverlap(recon, orig)).flatten()
+print(f"  median={np.median(mm):.2e}  mean={np.mean(mm):.2e}  max={np.max(mm):.2e}")
 
-plot_loss(history_autoencoder_phase, "phase_autoencoder_loss.png")
-
-# Reconstruction mismatches
-recon_ampl = autoencoder_ampl.predict(y_test_app_ampl)
-recon_phase = autoencoder_phase.predict(y_test_app_phase)
-recon = recon_ampl * np.exp(1j * recon_phase * norm)
-mismatch = 1 - myoverlap(recon, y_test_app_ampl * np.exp(1j * y_test_app_phase * norm))
-
-print(f"Reconstruction mismatch: {mismatch.numpy()}")
-# Plot the first reconstructed waveform
-fig, ax = plt.subplots(figsize=(10, 5))
-idx = np.argmax(mismatch)
-plot_waveform(
-    y_test_app_ampl[idx] * np.exp(1j * y_test_app_phase[idx] * norm), recon[idx], ax=ax
-)
-
-plt.savefig("reconstructed_waveform.png")
-plt.close()
-
-
-# Save the mismatches and the params in a csv file
-df = pd.DataFrame({"mismatch": mismatch})
-df.to_csv("recon_mismatches.csv", index=False)
-
-plot_mismatch(mismatch, "mismatch_distribution.png")
-
-# Save the models
-autoencoder_ampl.save("autoencoder_ampl.keras")
-autoencoder_phase.save("autoencoder_phase.keras")
-
-encoder_ampl.save("encoder_ampl.keras")
-encoder_phase.save("encoder_phase.keras")
-
-decoder_ampl.save("decoder_ampl.keras")
-decoder_phase.save("decoder_phase.keras")
+plot_mismatch(mm, os.path.join(outdir, f"mismatch_dist_{mode_str}.png"))
+print(f"DONE — results in {outdir}/")

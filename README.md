@@ -3,6 +3,9 @@
 A fast autoencoder-based surrogate model for the (2,2) mode of gravitational waveforms from quasi-circular, non-precessing binary black hole mergers with mass ratio q ≤ 8 and aligned spins.
 
 Paper: [arXiv:2602.00203](https://arxiv.org/abs/2602.00203)
+DOI: https://doi.org/10.1103/qqln-f8vy
+Phys. Rev. D 114, 083047 – Published 26 October, 2026
+
 
 ## Installation
 
